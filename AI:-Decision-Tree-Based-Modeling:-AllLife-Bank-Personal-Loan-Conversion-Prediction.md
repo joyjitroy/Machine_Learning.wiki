@@ -1,4 +1,3 @@
-## AI: Decision Tree Based Modeling: AllLife Bank Personal Loan Conversion Prediction
 Developed a predictive model for AllLife Bank to identify high-probability liability customers for personal loan conversion. Utilized tree-based models (Decision Trees, Random Forest, Gradient Boosting) to analyze customer attributes and predict loan purchase likelihood. Insights from the model will inform targeted marketing campaigns to increase conversion rates.
 
 [AllLife Bank Personal Loan Campaign](https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/AllLife_Bank_Personal_Loan_Campaign.ipynb)

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<h2>Artificial Intelligence (AI) and Machine Learning (ML) Project Overview</h2>
+<h2>Project Overview</h2>
 
 <table>
     <thead>

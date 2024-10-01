@@ -1,5 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Overview</title>
+</head>
+<body>
+
 <h2>Project Overview</h2>
 
 <table>
@@ -7,6 +14,7 @@
         <tr>
             <th>Project Name</th>
             <th>Description</th>
+            <th>Technologies Used</th>
         </tr>
     </thead>
     <tbody>
@@ -17,6 +25,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">Project Link: FoodHub Predictive Analysis</a>
             </td>
+            <td>Python, Pandas, NumPy, Matplotlib</td>
         </tr>
         <tr>
             <td class="project-title">Decision Tree Based Model: AllLife Bank Personal Loan Conversion Prediction</td>
@@ -25,6 +34,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/AllLife_Bank_Personal_Loan_Campaign.ipynb">AllLife Bank Personal Loan Conversion Prediction</a>
             </td>
+            <td>Python, scikit-learn, Pandas, Matplotlib</td>
         </tr>
         <tr>
             <td class="project-title">Classification Model: Thera Bank Credit Card Churn Prediction</td>
@@ -33,6 +43,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Credit_Card_Users_Churn_Prediction.ipynb">Thera Bank Credit Card Churn Prediction</a>
             </td>
+            <td>Python, scikit-learn, Pandas, XGBoost</td>
         </tr>
         <tr>
             <td class="project-title">Artificial Neural Networks: Bank Customer Churn Prediction</td>
@@ -41,6 +52,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/%20Bank_Customer_Churn_Prediction_using_Artificial_Neural_Networks.ipynb">Bank Customer Churn Prediction</a>
             </td>
+            <td>Python, TensorFlow, Keras, Pandas</td>
         </tr>
         <tr>
             <td class="project-title">Computer Vision: Plant Seeding Classification</td>
@@ -49,6 +61,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
             </td>
+            <td>Python, TensorFlow, Keras, OpenCV</td>
         </tr>
     </tbody>
 </table>

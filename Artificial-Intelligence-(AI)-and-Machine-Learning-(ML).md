@@ -57,11 +57,11 @@
         <tr>
             <td class="project-title">NLP: Stock Sentiment Analysis</td>
             <td class="project-description">
-                sasass
+                Designed and developed a Natural Language Processing (NLP) model to perform sentiment analysis on stock-related news articles, assessing their impact on stock prices. The model processed historical news data, categorizing sentiment polarity as positive, neutral, or negative. By aggregating sentiment scores weekly, the system identified trends in market sentiment, empowering financial analysts to make data-driven investment decisions and optimize strategies for improved client outcomes.
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/NLP_Stock_Sentiment_Analysis_Full_Code.ipynb">Stock Sentiment Analysis</a>
             </td>
-            <td>Python, TensorFlow, Keras, OpenCV</td>
+            <td>Python, Pandas, NumPy, Gensim, Torch, Sentence Transformers, Scikit-learn, Hugging Face Hub</td>
         </tr>
 <tr>
             <td class="project-title">Data Science: FoodHub Predictive Analysis</td>

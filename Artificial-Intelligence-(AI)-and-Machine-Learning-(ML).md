@@ -55,11 +55,11 @@
             <td>Python, TensorFlow, Keras, Pandas</td>
         </tr>
         <tr>
-            <td class="project-title">NLP</td>
+            <td class="project-title">NLP: Stock Sentiment Analysis</td>
             <td class="project-description">
                 sasass
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/NLP_Stock_Sentiment_Analysis_Full_Code.ipynb">Stock Sentiment Analysis</a>
             </td>
             <td>Python, TensorFlow, Keras, OpenCV</td>
         </tr>

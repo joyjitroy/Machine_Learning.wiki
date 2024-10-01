@@ -55,13 +55,22 @@
             <td>Python, TensorFlow, Keras, Pandas</td>
         </tr>
         <tr>
-            <td class="project-title">Computer Vision: Plant Seeding Classification</td>
+            <td class="project-title">NLP</td>
             <td class="project-description">
-                Agriculture urgently needs modernizing, with AI and Deep Learning poised to revolutionize the industry by reducing manual labor, improving crop yields, and promoting sustainable practices through efficient plant identification.
+                sasass
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
             </td>
             <td>Python, TensorFlow, Keras, OpenCV</td>
+        </tr>
+<tr>
+            <td class="project-title">Data Science: FoodHub Predictive Analysis</td>
+            <td class="project-description">
+                Analyzed data for FoodHub, a food aggregator company, to enhance customer experience. Investigated demand for different restaurants, order patterns, and customer ratings. Utilized Python to extract insights from the dataset, providing actionable recommendations to improve business outcomes and inform strategic decisions.
+                <br><br>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">Project Link: FoodHub Predictive Analysis</a>
+            </td>
+            <td>Python, Pandas, NumPy, Matplotlib</td>
         </tr>
     </tbody>
 </table>

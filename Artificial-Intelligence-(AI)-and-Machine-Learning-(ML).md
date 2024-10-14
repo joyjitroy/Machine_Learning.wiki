@@ -3,19 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            margin: 0;
+    <style> 
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #f4f4f9; 
+            margin: 0; 
             padding: 20px;
         }
-        
         h2 {
             color: #333;
             text-align: center;
         }
-
         table {
             width: 100%;
             border-collapse: collapse;
@@ -23,33 +21,27 @@
             background-color: #fff;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
         }
-
         th, td {
             padding: 15px;
             text-align: left;
         }
-
         th {
             background-color: #4CAF50;
             color: white;
             font-size: 16px;
             text-transform: uppercase;
         }
-
         tr:nth-child(even) {
             background-color: #f2f2f2;
         }
-
         tr:hover {
             background-color: #e9f5e9;
         }
-
         td a {
             color: #4CAF50;
             text-decoration: none;
             font-weight: bold;
         }
-
         td a:hover {
             text-decoration: underline;
         }
@@ -80,7 +72,9 @@
         <tr>
             <td class="project-title">Computer Vision: Plant Seeding Classification</td>
             <td class="project-description">
-                Agriculture urgently needs modernizing, with AI and Deep Learning poised to revolutionize the industry by reducing manual labor, improving crop yields, and promoting sustainable practices through efficient plant identification.
+                The agriculture industry is in urgent need of modernization, as manual tasks like checking plant growth and identifying different plants and weeds remain labor-intensive. Despite advancements in agricultural technology, workers still spend significant time on these tasks. Artificial Intelligence (AI) and Deep Learning have the potential to revolutionize the industry by reducing the need for manual labor in identifying plants, improving efficiency, and crop yields. This shift could free up workers for more strategic decision-making and lead to more sustainable agricultural practices over time.
+                <br><br>
+                The aim of this project is to build a Convolutional Neural Network (CNN) to classify plant seedlings into their respective categories.
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
             </td>

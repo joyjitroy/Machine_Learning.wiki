@@ -13,7 +13,7 @@
         <tr>
             <th>Project Name</th>
             <th>Description</th>
-            <th>Technologies Used</th>
+            <th>Libraries Used</th>
         </tr>
     </thead>
     <tbody>

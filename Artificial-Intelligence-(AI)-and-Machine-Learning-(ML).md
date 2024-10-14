@@ -19,12 +19,12 @@
     </thead>
     <tbody>
         <tr>
-            <td class="project-title">Computer Vision: Plant Seedlings Classification</td>
+            <td class="project-title">xxx</td>
             <td class="project-description">
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Computer Vision: Plant Seedlings Classification</a>
+                <a href="xxx">xxx</a>
             </td>
-            <td>Python, Pandas, NumPy, Seaborn, Tensorflow, Keras </td>
+            <td>mmm </td>
         </tr>
         <tr>
             <td class="project-title">Convolutional neural network (CNN): Plant Seedlings Classification</td>
@@ -34,7 +34,7 @@
                 <br><br>
                 <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/AllLife_Bank_Personal_Loan_Campaign.ipynb">AllLife Bank Personal Loan Conversion Prediction</a>
             </td>
-            <td>Python, scikit-learn, Pandas, Matplotlib</td>
+            <td>Python, Pandas, NumPy, Seaborn, Tensorflow, Keras</td>
         </tr>
         <tr>
             <td class="project-title">Classification Model: Thera Bank Credit Card Churn Prediction</td>

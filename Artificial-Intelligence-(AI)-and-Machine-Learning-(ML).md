@@ -19,11 +19,11 @@
     </thead>
     <tbody>
         <tr>
-            <td class="project-title">Data Science: FoodHub Predictive Analysis</td>
+            <td class="project-title">xxx</td>
             <td class="project-description">
-                Analyzed data for FoodHub, a food aggregator company, to enhance customer experience. Investigated demand for different restaurants, order patterns, and customer ratings. Utilized Python to extract insights from the dataset, providing actionable recommendations to improve business outcomes and inform strategic decisions.
+                yyy.
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">Project Link: FoodHub Predictive Analysis</a>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">Project Link: lll</a>
             </td>
             <td>Python, Pandas, NumPy, Matplotlib</td>
         </tr>

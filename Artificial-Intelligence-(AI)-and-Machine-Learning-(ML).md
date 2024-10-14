@@ -3,7 +3,7 @@
         <tr>
             <th style="padding: 15px; background-color: #4CAF50; color: white; font-size: 16px; text-transform: uppercase; text-align: left;">Project Name</th>
             <th style="padding: 15px; background-color: #4CAF50; color: white; font-size: 16px; text-transform: uppercase; text-align: left;">Description</th>
-            <th style="padding: 15px; background-color: #4CAF50; color: white; font-size: 16px; text-transform: uppercase; text-align: left;">Technologies Used</th>
+            <th style="padding: 15px; background-color: #4CAF50; color: white; font-size: 16px; text-transform: uppercase; text-align: left;">Libraries Used</th>
         </tr>
     </thead>
     <tbody>

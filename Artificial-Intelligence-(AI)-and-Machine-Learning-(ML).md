@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Overview</title>
 </head>
 <body>
 
@@ -14,18 +13,36 @@
         <tr>
             <th>Project Name</th>
             <th>Description</th>
-            <th>Libraries Used</th>
+            <th>Technologies Used</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td class="project-title">Data Science: FoodHub Predictive Analysis</td>
+            <td class="project-title">Natural Language Processing (NLP): Stock Sentiment Analysis</td>
             <td class="project-description">
-                Analyzed data for FoodHub, a food aggregator company, to enhance customer experience. Investigated demand for different restaurants, order patterns, and customer ratings. Utilized Python to extract insights from the dataset, providing actionable recommendations to improve business outcomes and inform strategic decisions.
+                Designed and developed a Natural Language Processing (NLP) model to perform sentiment analysis on stock-related news articles, assessing their impact on stock prices. The model processed historical news data, categorizing sentiment polarity as positive, neutral, or negative. By aggregating sentiment scores weekly, the system identified trends in market sentiment, empowering financial analysts to make data-driven investment decisions and optimize strategies for improved client outcomes.
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">Project Link: FoodHub Predictive Analysis</a>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/NLP_Stock_Sentiment_Analysis_Full_Code.ipynb">Stock Sentiment Analysis</a>
             </td>
-            <td>Python, Pandas, NumPy, Matplotlib</td>
+            <td>Python, Pandas, NumPy, Gensim, Torch, Sentence Transformers, Scikit-learn, Hugging Face Hub</td>
+        </tr>
+        <tr>
+            <td class="project-title">Computer Vision: Plant Seeding Classification</td>
+            <td class="project-description">
+                Agriculture urgently needs modernizing, with AI and Deep Learning poised to revolutionize the industry by reducing manual labor, improving crop yields, and promoting sustainable practices through efficient plant identification.
+                <br><br>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
+            </td>
+            <td>Python, TensorFlow, Keras, OpenCV</td>
+        </tr>
+        <tr>
+            <td class="project-title">Artificial Neural Networks: Bank Customer Churn Prediction</td>
+            <td class="project-description">
+                Designed and developed a feed-forward Artificial Neural Network (ANN) classifier to predict customer churn for a bank, identifying at-risk customers who are likely to leave within the next 6 months. The ANN model analyzed customer data to determine key factors influencing churn decisions, enabling targeted retention strategies and informed service improvements to enhance customer satisfaction and loyalty.
+                <br><br>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Bank_Customer_Churn_Prediction_using_Artificial_Neural_Networks.ipynb">Bank Customer Churn Prediction</a>
+            </td>
+            <td>Python, TensorFlow, Keras, Pandas</td>
         </tr>
         <tr>
             <td class="project-title">Decision Tree Based Model: AllLife Bank Personal Loan Conversion Prediction</td>
@@ -46,22 +63,13 @@
             <td>Python, scikit-learn, Pandas, XGBoost</td>
         </tr>
         <tr>
-            <td class="project-title">Artificial Neural Networks: Bank Customer Churn Prediction</td>
+            <td class="project-title">Data Science: FoodHub Predictive Analysis</td>
             <td class="project-description">
-                Designed and developed a feed-forward Artificial Neural Network (ANN) classifier to predict customer churn for a bank, identifying at-risk customers who are likely to leave within the next 6 months. The ANN model analyzed customer data to determine key factors influencing churn decisions, enabling targeted retention strategies and informed service improvements to enhance customer satisfaction and loyalty.
+                Analyzed data for FoodHub, a food aggregator company, to enhance customer experience. Investigated demand for different restaurants, order patterns, and customer ratings. Utilized Python to extract insights from the dataset, providing actionable recommendations to improve business outcomes and inform strategic decisions.
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Bank_Customer_Churn_Prediction_using_Artificial_Neural_Networks.ipynb">Bank Customer Churn Prediction</a>
+                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/FoodHub%20Predictive%20Analysis.ipynb">FoodHub Predictive Analysis</a>
             </td>
-            <td>Python, TensorFlow, Keras, Pandas</td>
-        </tr>
-        <tr>
-            <td class="project-title">Computer Vision: Plant Seeding Classification</td>
-            <td class="project-description">
-                Agriculture urgently needs modernizing, with AI and Deep Learning poised to revolutionize the industry by reducing manual labor, improving crop yields, and promoting sustainable practices through efficient plant identification.
-                <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/Computer_Vision_Plant_Seedlings_Classification.ipynb">Plant Seedlings Classification</a>
-            </td>
-            <td>Python, TensorFlow, Keras, OpenCV</td>
+            <td>Python, Pandas, NumPy, Matplotlib</td>
         </tr>
     </tbody>
 </table>

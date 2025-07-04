@@ -12,7 +12,7 @@
             <td>
                 Designed and developed a Natural Language Processing (NLP) model to perform sentiment analysis on stock-related news articles, assessing their impact on stock prices. The model processed historical news data, categorizing sentiment polarity as positive, neutral, or negative. By aggregating sentiment scores weekly, the system identified trends in market sentiment, empowering financial analysts to make data-driven investment decisions and optimize strategies for improved client outcomes.
                 <br><br>
-                <a href="https://github.com/joyjitroy/Machine_Learning/blob/Machine_Learning/NLP_Stock_Sentiment_Analysis_Full_Code.ipynb">Stock Sentiment Analysis</a>
+                <a href="https://colab.research.google.com/github/joyjitroy/Machine_Learning/blob/main/NLP_Stock_Sentiment_Analysis.ipynb">Stock Sentiment Analysis</a>
             </td>
             <td>Python, Pandas, NumPy, Gensim, Torch, Sentence Transformers, Scikit-learn, Hugging Face Hub</td>
         </tr>
